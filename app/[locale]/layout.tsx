@@ -1,3 +1,4 @@
+import ReactDOM from 'react-dom';
 import '@fontsource/poppins/300.css';
 import '@fontsource/poppins/400.css';
 import '@fontsource/poppins/500.css';
@@ -102,6 +103,7 @@ export default async function LocaleLayout({
   const { locale } = await params;
   const loc = (locales.includes(locale as Locale) ? locale : defaultLocale) as Locale;
   const config = localeConfig[loc];
+  ReactDOM.preload('/images/hero/mainbg.jpg', { as: 'image', fetchPriority: 'high' });
 
   return (
     <html

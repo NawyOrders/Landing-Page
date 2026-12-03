@@ -55,7 +55,7 @@ export default function Hero({ dict, locale }: { dict: Dictionary; locale: Local
         <div className="hero-inner">
           <div className="hero-copy">
             <span className="chip chip--shine hero-badge" data-reveal="flip" style={revealStyle('50ms')}>{dict.hero.badge}</span>
-            <h1 className="hero-title" data-reveal style={revealStyle('150ms')}>
+            <h1 className="hero-title">
               <span className="hero-title-line">
                 {dict.hero.title1}
                 <img
@@ -73,10 +73,10 @@ export default function Hero({ dict, locale }: { dict: Dictionary; locale: Local
                 <span className="hero-title-em">{dict.hero.title3Em}</span>
               </em>
             </h1>
-            <p className="hero-text" data-reveal style={revealStyle('250ms')}>
+            <p className="hero-text">
               <HeroText text={dict.hero.text} locale={locale} />
             </p>
-            <div className="hero-cta-wrap" data-reveal style={revealStyle('350ms')}>
+            <div className="hero-cta-wrap">
               <img
                 className="hero-spark hero-spark--cta"
                 src="/images/spark-burst.png"
