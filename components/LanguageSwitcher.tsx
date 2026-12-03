@@ -39,7 +39,7 @@ export default function LanguageSwitcher({
             onClick={() => switchLocale(loc)}
             className={`lang-btn${isActive ? ' is-active' : ''}`}
             aria-pressed={isActive}
-            aria-label={`Switch to ${localeConfig[loc as keyof typeof localeConfig]?.name ?? loc}`}
+            aria-label={`${loc === 'ar' ? 'عربي' : 'EN'}, switch to ${localeConfig[loc as keyof typeof localeConfig]?.name ?? loc}`}
             lang={loc}
           >
             {loc === 'ar' ? 'عربي' : 'EN'}

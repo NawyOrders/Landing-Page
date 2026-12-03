@@ -488,7 +488,7 @@ a {
 }
 
 .header-lang .lang-btn.is-active {
-  background: var(--red);
+  background: #c92d17;
   color: #fff;
 }
 
