@@ -28,6 +28,7 @@ const notoKufiArabic = Noto_Kufi_Arabic({
 });
 
 const baseMetadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://nawy-order.vercel.app'),
   title: 'Nawy Orders — Your Restaurant. Your Orders. All in One Place.',
   description:
     'Manage orders, simplify daily operations, and deliver a better customer experience — all from one powerful platform. Zero commission, smart dashboard, and a branded app for your restaurant.',

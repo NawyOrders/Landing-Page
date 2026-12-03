@@ -102,8 +102,8 @@ export default function Hero({ dict, locale }: { dict: Dictionary; locale: Local
           <img
             className="hero-devices"
             src="/images/hero/platewithdevices-cutout.webp"
-            width="3465"
-            height="2530"
+            width="1400"
+            height="1022"
             alt={dict.hero.imageAlt}
             fetchPriority="high"
           />
